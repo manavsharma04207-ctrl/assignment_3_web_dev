@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>use of table tag</title>
+</head>
+<body>
+    <h1>STUDENT GRADES</h1><hr>
+    <table border="2px">
+       <thead>
+        <tr>
+            <th>NAME</th>
+            <th>MATHS</th>
+            <th>SCIENCE</th>
+            <th>ENGLISH</th>
+        </tr>
+       </thead> 
+       <tbody>
+        <tr>
+            <td>MANAV SHARMA</td>
+            <td>98%</td>
+            <td>90%</td>
+            <td>90%</td>
+        </tr>
+        <tr>
+            <td>KUNAL KASHYAP</td>
+            <td>85%</td>
+            <td>89%</td>
+            <td>95%</td>
+        </tr>
+        <tr>
+            <td>SURYA PRATAP SINGH</td>
+            <td>83</td>
+            <td>79%</td>
+            <td>91%</td>
+        </tr>
+       </tbody>
+    </table>
+</body>
+</html>

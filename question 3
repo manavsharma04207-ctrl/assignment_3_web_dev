@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Blog</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>My Semantic Blog</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Section -->
+    <main>
+        <section>
+            <h2>Latest Articles</h2>
+            <article>
+                <h3>Article 1 </h3>
+                <p>This is a summary of the first article. <a href="#">Read more...</a></p>
+            </article>
+            <article>
+                <h3>Article 2 </h3>
+                <p>This is a summary of the second article. <a href="#">Read more...</a></p>
+            </article>
+            <article>
+                <h3>Article 3 </h3>
+                <p>This is a summary of the third article. <a href="#">Read more...</a></p>
+            </article>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2025 My Semantic Blog. All rights reserved.</p>
+    </footer>
+</body>
+</html>
+
+
